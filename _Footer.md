@@ -5,10 +5,4 @@
 
 * [**Stepic API**](https://stepik.org/api/docs/)
 
-* [**Графическое представление модели данных**](https://github.com/moevm/nosql1h19-stepik-open-data/wiki/Графическое-представление-модели-данных)
-
-* [**Модель данных JSON**](https://github.com/moevm/nosql1h19-stepik-open-data/wiki/Модель-данных-JSON)
-
-* [**Описание запросов к нереляционной модели данных**](https://github.com/moevm/nosql1h19-stepik-open-data/wiki/Описание-запросов-к-нереляционной-модели-данных)
-
-* [**Оценка удельного объема информации модели данных**](https://github.com/moevm/nosql1h19-stepik-open-data/wiki/Оценка-удельного-объема-информации-модели-данных)
+* [**Модель данных**](https://github.com/moevm/nosql1h19-stepik-open-data/wiki/Модель-данных)
