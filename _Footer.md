@@ -6,3 +6,5 @@
 * [**Stepic API**](https://stepik.org/api/docs/)
 
 * [**Модель данных**](https://github.com/moevm/nosql1h19-stepik-open-data/wiki/Модель-данных)
+
+* [**Документация**](https://github.com/moevm/nosql1h19-stepik-open-data/wiki/Документация)
